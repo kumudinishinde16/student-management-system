@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My First Project</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <h1>My First Full Stack Project</h1>
+    <p>Welcome! Let's get started.</p>
+
+    <input type="text" id="name" placeholder="Enter Name" required>
+
+<input type="text" id="branch" placeholder="Enter Branch" required>
+    <button onclick="submitData()">Submit</button>
+
+    <h3 id="result"></h3>
+
+    <button onclick="getStudents()">View Students</button>
+
+    <ul id="studentList"></ul>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
